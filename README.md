@@ -64,6 +64,9 @@ doc-audit: 14 files, 22.0 MB, 13 findings (high 1 / medium 5 / low 7) -> example
 
 Open `examples/report/doc-audit-report.md`. On your own folder it is the same command:
 
+Want to read the output before running anything? **[docs/sample-report.md](docs/sample-report.md)**
+is the full report from the demo folder, committed as-is.
+
 ```bash
 python -m docaudit "D:/Shared/客户资料" --out report --format both
 ```
