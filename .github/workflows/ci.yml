@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.9", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: End-to-end on the demo library
+        run: |
+          python examples/make_demo_library.py --force
+          python -m docaudit examples/demo-library --out examples/report --format both
+      - name: Report is non-empty
+        run: python -c "import pathlib,sys; p=pathlib.Path('examples/report/doc-audit-report.md'); sys.exit(0 if p.stat().st_size > 500 else 1)"

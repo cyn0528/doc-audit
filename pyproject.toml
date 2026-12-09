@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-audit"
+version = "1.0.0"
+description = "Offline health check for a folder of documents: names, sizes and extensions only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "doc-audit authors" }]
+keywords = ["documents", "audit", "cli", "offline", "housekeeping"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business",
+    "Topic :: System :: Filesystems",
+]
+dependencies = []
+
+[project.optional-dependencies]
+deep = ["pdfplumber>=0.10"]
+
+[project.scripts]
+doc-audit = "docaudit.cli:main"
+
+[tool.setuptools]
+packages = ["docaudit"]
