@@ -158,6 +158,15 @@ my own document archive before reorganizing it — the report is what tells me w
 start and how much work it actually is, instead of guessing from the folder tree. This
 repository is the cleaned-up, test-covered version of that script.
 
+## If you want this for your own folder
+
+I build these for a living — document libraries, batch file processing, and offline tools
+that have to run where nothing can be installed. If you have a folder nobody wants to open,
+send me a screenshot of the tree and I'll tell you straight whether `doc-audit` answers it or
+you need something built for the case.
+
+Chen Yannian · 2469968233@qq.com · WeChat `cz528216`
+
 ## Limits
 
 - It does not deduplicate by content hash, and says so: `duplicate-stem` flags *possible*
