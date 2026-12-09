@@ -43,7 +43,7 @@ Word、PDF、扫描件三个版本，`客户清单.xlsx` 是 0 字节（当年�
 只需要 Python 3.9+，不用装任何包。
 
 ```bash
-git clone https://github.com/<you>/doc-audit && cd doc-audit
+git clone https://github.com/cyn0528/doc-audit && cd doc-audit
 
 # 1. 生成一个故意做乱的演示目录（14 个文件，其中一个 22 MB）
 python examples/make_demo_library.py --force

@@ -1,5 +1,7 @@
 # doc-audit
 
+![ci](https://github.com/cyn0528/doc-audit/actions/workflows/ci.yml/badge.svg)
+
 A zero-dependency Python CLI that health-checks a folder of documents and hands you a
 report you can act on — **without opening a single file**.
 
@@ -47,7 +49,7 @@ Output is Markdown for humans and JSON for scripts. Exit code tells CI whether t
 Requires Python 3.9+. Nothing to install.
 
 ```bash
-git clone https://github.com/<you>/doc-audit && cd doc-audit
+git clone https://github.com/cyn0528/doc-audit && cd doc-audit
 
 # 1. build a deliberately messy demo folder (14 files, one of them 22 MB)
 python examples/make_demo_library.py --force
